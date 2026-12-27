@@ -1,0 +1,3 @@
+[![make.fun](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355.svg)](https://make.fun/c/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![rank](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/Kikuk00/makefun-u-jackxyz72-forgot-your-password-again-the-one-line-99715355/rank.svg)](https://make.fun/c/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
+[![reward](https://make.fun/badge/u-jackxyz72-forgot-your-password-again-the-one-line-99715355/Kikuk00/makefun-u-jackxyz72-forgot-your-password-again-the-one-line-99715355/reward.svg)](https://make.fun/c/u-jackxyz72-forgot-your-password-again-the-one-line-99715355)
